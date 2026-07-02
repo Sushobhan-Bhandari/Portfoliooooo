@@ -1,0 +1,56 @@
+nav
+{
+    background: white;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 5px;
+}
+
+.logo
+{
+    text-align: left;
+    margin-left: 50px;
+    font-size: large;
+    font-size: xx-large;
+}
+
+.bar
+{
+    width: 50%; 
+    float: right;
+    margin: 5px;
+}
+
+.menu
+{
+    background-color: white
+}
+
+.current
+{
+    background-color: purple;
+    color: white;
+}
+
+td
+{
+    text-align: center;
+}
+
+a 
+{
+    text-decoration: none;
+}
+
+td :hover
+{
+    background-color: gray;
+}
+
+body{
+    background-image: linear-gradient(to left, #CE73F5, #fff);
+}
+.hero
+{
+    
+}
