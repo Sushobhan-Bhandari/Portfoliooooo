@@ -3,30 +3,99 @@
 <head>
     <meta charset='utf-8'>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <title>Introduction</title>
+    <title>Sushov | Introduction</title>
     <link rel="stylesheet" href='style.css'>
 </head>
 
 <style>
+    .contact p {
+      font-size: 14px;
+      margin: 10px;
+    }
+
+    .hero
+    {
+        display: flex;
+      justify-content: space-between;
+      margin: 50px;
+      padding: 30px;
+      border-radius: 30px;
+    }
+
+    .hero-content {
+        width: 50%;
+        padding: auto;
+        margin-right: 30px;
+        text-align: center;
+    }
+
+    .hero-visual {
+        width: 50%;
+        padding: auto;
+        margin-left: 30px;
+        text-align: center;
+        flex-direction: row-reverse;
+        position: relative;
+    }
+    .yellow-circle {
+        position: absolute;
+        width: 420px;
+        height: 420px;
+        background: #f2c647;
+        border-radius: 50%;
+        top: 22px;
+        right: 30px;
+        z-index: 1;
+    }
+    .hero-visual img{
+        position: absolute;
+        z-index: 3;
+        height: 440px;
+        bottom: -10px;
+        right: 80px;
+        object-fit: contain;
+        filter:
+            drop-shadow(0 0 2px white)
+            drop-shadow(0 0 3px white)
+            drop-shadow(0 10px 8px rgba(0, 0, 0, 0.35));
+    }
+
+    .education {
+        width: 100%;
+        border-collapse: collapse;
+        table-layout: fixed;
+    }
+
+    .education td {
+        width: 50%;
+    }
+
+    .images {
+        text-align: right;
+        white-space: nowrap;
+    }
+
+    .logo {
+        width: 100px;
+        height: auto;
+        margin-left: 20px;
+    }
 
 </style>
 
 <body>
     <nav>
-        <section class = "logo">
-            <a href = "#">Sushov</a>
-        </section>
-
         <table class = "bar">
             <tr>
                 <td class = "current">
-                   <a href = "index.html">Home</a>
+                   <a href = "#">Home</a>
                 </td>
+                
                 <td class = "menu">
                     <a href = "skills.html">Skills</a>
                 </td>
                 <td class = "menu">
-                    <a href = "projects.html">Projects</a>
+                    <a href = "project.html">Projects</a>
                 </td>
                 <td class = "menu">
                     <a href = "contact.html">Contact</a>
@@ -36,13 +105,79 @@
     </nav>
 
     <div class = "hero">
-        <section class = "name">
-            Hello, I'm <br>Sushov Bhandari the heroic man
+        <section class = "hero-content">
+            
+                <h1 style="color: dimgrey;">"I'm a Freeland UI/UX Designer,<br>
+                    and Developer based in Kathmandu, Nepal.<br>
+                    I strive to build immersive and beautiful<br>
+                    web applications throught carefully crafted<br>
+                    code and user-centric design."</h1>
+            
         </section>
-        <p>
-            I'm a Freelancer UI/UX Designer, and Developer based in Kathmandu, Nepal. I strive to build immersive and beautiful web applications throught carefully crafted code and user-centric design.
-        </p>
+
+        <section class="hero-visual">
+
+            <div class = "yellow-circle"></div>
+
+    		<img src="" alt="Profile Photo" >
+
+        </section>
+
     </div>
+
+        <section style="margin: 50px;">
+    		<h1>Sushobhan Bhandari</h1>
+    		<h3>Web Designer</h3>
+
+   			<div class="contact">
+      			<p> +977 9863197401 </p>
+      			<p> sushobhan@gmail.com </p>
+    		</div>
+
+    		<hr>
+    		<div>
+    			<p><i>“I design with purpose, turning ideas into clean, user-friendly visuals that bring the EcoMart brand to life.”</i></p>
+    		</div>
+
+        </section>
+
+	<div class="container">
+		<div class = "detail">
+    		<h2>Education</h2>
+
+            <table class = "education">
+                <tr>
+                    <td>
+                        <p style="text-align: left;"> 
+                        <h5 style="color: darkgrey;">2025 ----- Present</h5><br>
+                            BSc. (Hons) Computing<br>
+                        Islington College, London Metropolitan University</p>
+                    </td>
+
+                    <td style = "width: 50%;" class = "images">
+                        <img src="islington_logo.png" class = "logo"><img src="LMU_logo.png" class = "logo">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <p style="text-align: left;"> 
+                        <h5 style="color: darkgrey;">2022 ----- 2024</h5><br>
+                        A-LEVELS<br>
+                        Xavier International College,<br>
+                        Cambridge Assessment International Education</p>
+                    </td>
+
+                    <td style = "width: 50%;" class = "images">
+                        <img src="xavier_logo.png" class = "logo"><img src="Caie_logo.png" class = "logo">
+                    </td>
+                </tr>
+            </table>
+		</div>
+
+	</div>
     
+    
+
 </body>
-</html>>
+</html>
